@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+margin-top:50px;
+}
+
+input{
+padding:10px;
+}
+
+button{
+padding:10px;
+background-color:blue;
+color:white;
+border:none;
+}
+
+button:hover{
+background-color:red;
+}
+
+</style>
+
+</head>
+<body>
+
+<h2>HTML CSS JavaScript Events</h2>
+
+<form onsubmit="submitMsg()">
+
+<input type="text"
+id="name"
+placeholder="Type Something"
+
+onkeyup="keyMsg()"
+
+onmouseover="overMsg()"
+
+onmouseout="outMsg()">
+
+<br><br>
+
+<button type="button"
+onclick="clickMsg()">
+
+Click Me
+
+</button>
+
+<br><br>
+
+<input type="submit">
+
+</form>
+
+
+<script>
+
+function clickMsg(){
+
+document.getElementById("demo").innerHTML =
+"Button Clicked";
+
+}
+
+function submitMsg(){
+
+alert("Form Submitted");
+
+}
+
+function overMsg(){
+
+document.getElementById("demo").innerHTML =
+"Mouse Over";
+
+}
+
+function outMsg(){
+
+document.getElementById("demo").innerHTML =
+"Mouse Out";
+
+}
+
+function keyMsg(){
+
+var x =
+document.getElementById("name").value;
+
+document.getElementById("demo").innerHTML =
+x;
+
+}
+
+</script>
+
+</body>
+</html>
